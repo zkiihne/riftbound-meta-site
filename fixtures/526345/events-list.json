@@ -1,0 +1,65 @@
+[
+  {
+    "id": 683264,
+    "name": "Riftbound Regional Qualifier - Hartford",
+    "start_datetime": "2026-06-20T14:00:00+00:00",
+    "display_status": "complete",
+    "starting_player_count": 1954
+  },
+  {
+    "id": 667904,
+    "name": "Riftbound Regional Qualifier - Utrecht",
+    "start_datetime": "2026-06-13T08:00:00+00:00",
+    "display_status": "complete",
+    "starting_player_count": 1953
+  },
+  {
+    "id": 600265,
+    "name": "Riftbound Regional Qualifier - Vancouver",
+    "start_datetime": "2026-05-30T17:00:00+00:00",
+    "display_status": "complete",
+    "starting_player_count": 1833
+  },
+  {
+    "id": 559231,
+    "name": "Riftbound Regional Qualifier - Sydney",
+    "start_datetime": "2026-05-16T00:00:00+00:00",
+    "display_status": "complete",
+    "starting_player_count": 1405
+  },
+  {
+    "id": 502327,
+    "name": "Riftbound Regional Qualifier: Atlanta",
+    "start_datetime": "2026-04-25T14:00:00+00:00",
+    "display_status": "complete",
+    "starting_player_count": 1832
+  },
+  {
+    "id": 501773,
+    "name": "Riftbound Regional Qualifier: Lille",
+    "start_datetime": "2026-04-18T08:00:00+00:00",
+    "display_status": "complete",
+    "starting_player_count": 1949
+  },
+  {
+    "id": 365709,
+    "name": "Riftbound Regional Qualifier - Las Vegas",
+    "start_datetime": "2026-02-28T18:00:00+00:00",
+    "display_status": "complete",
+    "starting_player_count": 1670
+  },
+  {
+    "id": 365708,
+    "name": "Riftbound Regional Qualifier - Bologna",
+    "start_datetime": "2026-02-21T09:00:00+00:00",
+    "display_status": "complete",
+    "starting_player_count": 1719
+  },
+  {
+    "id": 291508,
+    "name": "Riftbound - Houston Regional Qualifier Main Event",
+    "start_datetime": "2025-12-05T14:00:00+00:00",
+    "display_status": "complete",
+    "starting_player_count": 1244
+  }
+]

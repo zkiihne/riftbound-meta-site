@@ -1,0 +1,1962 @@
+{
+  "results": [
+    {
+      "id": 5836146,
+      "player_match_relationships": [
+        {
+          "id": 11222901,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 160769,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Jacob W",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4040157,
+            "best_identifier": "The Hands",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 2,
+            "matches_lost": 4,
+            "matches_drawn": 0,
+            "total_match_points": 6,
+            "user": {
+              "id": 160769,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Jacob W",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "90b17e93-e28b-4f97-b6e2-635cdfe487bf",
+              "name": "Fiora, Grand Duelist",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/47b35f92-55e3-4651-95fb-7248855d78e7.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=5b7ab09895f77f67531ba652f3bc3faad7a44a12ade2e17cd0034777d9368681ccc0cf94a4c073aee28a15ca633dbb9e8d7a9681ee91c1d8ad0f389ce32a61a8a52a087e1d2a1432569728b203583578b39e9ca1a741d6c58b4dfcae7306563db4c35efd86b63dc3495413a4281e4e1bfbcdbc2096d4d2b76c9ee851a568c9255f62f1f5da869cd444594039fe88628d3d6e114b22b3ba09cb75084b4d0fbe1388718862d519761ab5c51d1778feca2565f43be46833ed27c8168899e50db88a5aa06ca9a04072b1af0b48ded06c977720905667b614e59720340c115894e9d6cfb4ab02760a552de6c992324c22898d83ed9ca5098a4eabf1ede7521ef77a07"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222902,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 39876,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "cameren k",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4040899,
+            "best_identifier": "fafafgvcwrqrebcg",
+            "is_guest": false,
+            "registration_status": "COMPLETE",
+            "matches_won": 8,
+            "matches_lost": 0,
+            "matches_drawn": 1,
+            "total_match_points": 25,
+            "user": {
+              "id": 39876,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "cameren k",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "71ead16b-bf55-4488-8b51-bcd1288e4107",
+              "name": "Ezreal, Prodigal Explorer",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/e4dfdf06-7a30-4846-b3e1-aaa8f65a45d9.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=a60a295e10c73ae51a2ede5ae217d6918b9abebff23b6f51baec334e8a4433b10c15ed49128a498a27753721018a2f5225f5c5e26ed61efad9ae21070396f9f83b3070e8d67cbbefc7e0fa431e054d0a1201062af3c71a7d4ad5ad25502b7fab64708290899a6f5c6bb4240af12b60a1b97147fc2c298f1fe5a740bc4e157bc3c4de31263d1014259edbf3302c377d61e8db0ef437ba062fb883d7c9cf73edb54ec262d210d01b01f340b86ce2e27a6ab8d3aa56cef860985c055fdc0b3bf1de6d2734112ccb7770d3e7c673b48c963721373e72e5c1b5c1f097642e3defe4a847d7d1e7c2b9f9e3b1df9343100a9337f3b0033e5ada4cdc68924b568cb065f2"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:06:34+00:00",
+      "team_event_match": null,
+      "table_number": 1135,
+      "order": 0,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 0,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 39876,
+      "assigned_judge": null,
+      "players": [
+        160769,
+        39876
+      ]
+    },
+    {
+      "id": 5836147,
+      "player_match_relationships": [
+        {
+          "id": 11222903,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 194557,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Allen W",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4044031,
+            "best_identifier": "ASC nalkpas",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 6,
+            "matches_lost": 1,
+            "matches_drawn": 2,
+            "total_match_points": 20,
+            "user": {
+              "id": 194557,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Allen W",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "7cc99ade-5a96-4724-a25e-42c9dadf4e61",
+              "name": "Diana, Scorn of the Moon",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/3fdea3a0-2265-480d-9c26-bb7ce08f6cb5.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=1a78e2cf0bd848d135f70c83c31123585a578ba9ae570ad6340d81604019c3e80ade24a51d31edfb83405f57c1d761baa8be20773fb4112945f4b07919283020fb299df5611fe820d2f902776eba9c8abfe4bfee7ff59bdb3dfddfdce8c70611b10808d501cc6eadc83f501a9585ce5af3c00fbd9343c091e7481baa9e2f99f2bb945c768e0227faf91c5577694afacde75417cfa9412c9f4e6133e261839d7004556c2af3737f393fecdf05e2e45b6e440c2272ddcc972bc80b170f5298dfad63ca7ffe239d10912a71edbb6a199837fd4e897260949ea99db7d17e751088007607b96eb3c4587ce14391b34f0e0e584998c335821b4095903c8966da78d17e"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222904,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 133841,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Andrew B",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 3370520,
+            "best_identifier": "RoxasBennison",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 2,
+            "matches_drawn": 1,
+            "total_match_points": 10,
+            "user": {
+              "id": 133841,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Andrew B",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "3bf6bd64-164e-4e47-9daa-871274568b6b",
+              "name": "Irelia, Blade Dancer",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/4f2c62f6-6859-4ee9-9e17-cbc52a19f692.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=63a7c599f18ab06ae91b880dbda67a73dcc97f0a77618b436e5739edbba9e05d9a3c59ad504cdc1fdc99fddbca4479284ef81aba6a3414fda34d134b96956d099b262c11cd1e4a6e81f41603cf105be38ba3b395c4a8f492a977db28c36b27011dc6745de5a5c79d9b714dc06ec8ee3096a81b498fa643296d94e56aad86281401f5d8b3356611196428b9a359bb74c63b79bafe462a2cd0365601bc96fec668e7f22a7ee055d061c393f8a2d17df80f6130e3adb7bfb51628a80a7c00297327aa33d141ffa18aafb728d10bfea034bccda65c9c80faadf477fc8c7bec14247ec9d9239f233b857bc405bbac35f83503b638c3ad1b5022041c6ff73d00bbe25d"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:22:25+00:00",
+      "team_event_match": null,
+      "table_number": 1136,
+      "order": 1,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": true,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 1,
+      "games_won_by_winner": 1,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": null,
+      "assigned_judge": null,
+      "players": [
+        194557,
+        133841
+      ]
+    },
+    {
+      "id": 5836148,
+      "player_match_relationships": [
+        {
+          "id": 11222905,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 50924,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Declan B",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4039899,
+            "best_identifier": "DinoDexter",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 9,
+            "user": {
+              "id": 50924,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Declan B",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "603b4961-ddff-4933-ab97-bc978cbbda38",
+              "name": "Viktor, Herald of the Arcane",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/a9b7f199-a31b-4f94-9b17-7cf640d5853a.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=10acb2be294a1b6fca583c32f68e0a0fe156d89eff712bbb21ac3ee85cc4def3ca6d9e553e1b4eec46e8deee394841b6f4fc45c35ed90579915a9a4c94fa94b91836cb5758836d4ff1435d5cd68718b60bf0dc4b31045d4fa782edc38eefdd821044cd5a94304a5e99b8df77e5787f61b175f7f4d9ff2d9f18ac7b584568c741519a1494f72014b2e608bb9e3622a509731afa71071b0951a052cee4c87822cbe61cad24c5321d218ce56623b8e29f94b1d739a1375fabf01b99ed4429d79899b827fd6d45493432381bbfb8118311a9daad69a521191cfd3f16af4c585ba7f51aead604995b9793a024a69f776ea0cdbf2635acf7a9f322acd8e253f3532667"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222906,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 174866,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Ryan B",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045197,
+            "best_identifier": "ASC Ryan",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 4,
+            "matches_lost": 2,
+            "matches_drawn": 1,
+            "total_match_points": 13,
+            "user": {
+              "id": 174866,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Ryan B",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "7cc99ade-5a96-4724-a25e-42c9dadf4e61",
+              "name": "Diana, Scorn of the Moon",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/3fdea3a0-2265-480d-9c26-bb7ce08f6cb5.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=1a78e2cf0bd848d135f70c83c31123585a578ba9ae570ad6340d81604019c3e80ade24a51d31edfb83405f57c1d761baa8be20773fb4112945f4b07919283020fb299df5611fe820d2f902776eba9c8abfe4bfee7ff59bdb3dfddfdce8c70611b10808d501cc6eadc83f501a9585ce5af3c00fbd9343c091e7481baa9e2f99f2bb945c768e0227faf91c5577694afacde75417cfa9412c9f4e6133e261839d7004556c2af3737f393fecdf05e2e45b6e440c2272ddcc972bc80b170f5298dfad63ca7ffe239d10912a71edbb6a199837fd4e897260949ea99db7d17e751088007607b96eb3c4587ce14391b34f0e0e584998c335821b4095903c8966da78d17e"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:03:49+00:00",
+      "team_event_match": null,
+      "table_number": 1137,
+      "order": 2,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 50924,
+      "assigned_judge": null,
+      "players": [
+        50924,
+        174866
+      ]
+    },
+    {
+      "id": 5836149,
+      "player_match_relationships": [
+        {
+          "id": 11222907,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 118501,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Justin S",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045110,
+            "best_identifier": "Iminha",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 9,
+            "user": {
+              "id": 118501,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Justin S",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "cb40b057-a72c-47d4-9280-d1d5d5c4a20d",
+              "name": "Lillia, Bashful Bloom",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/e62bc147-819f-4ec9-9df4-a0bf7960ffca.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=9a3da00d88db7a505ade0f4b3d2407679c3ef20f68e072c2ebd1af9ad7d6014393fac0e0a71c7ab9ea52bfa747e020436e4158dbebc4792b3c660a283287e7600a5dcce21e917a9cc1a1203edc0fb10f75f2361ef68a9a548069da5a1d2ba8044931f282dbe418ab24e47ecb7e208bdf6a88810a035e98bb947824dce1ca44423469fd3bb870967399960934508d221a96da37ab3e8517120b0cd28e7388463eaf08fc1e977a1ce57868e845028a0614bc6b555619e5364fc851e70241d40080a1663a2a7795620df653d757c7a7deca3e4fa7ed03413d7fc79aa0a26b4d1444041aa7c9ae697bc993ab69844fcad6450c3dab59c4fabf894f72ce5afeb2fd51"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222908,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 185268,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Luke S",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4039800,
+            "best_identifier": "PrevailingForce",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 2,
+            "matches_drawn": 1,
+            "total_match_points": 10,
+            "user": {
+              "id": 185268,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Luke S",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "fde624da-a618-47de-8d30-f9d9d6ac25fe",
+              "name": "Kha'Zix, Voidreaver",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/d7b310e5-6ff3-4568-ac31-b4402ea865aa.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=721d8e84f03ff19a86ffd8eb63db9eb6bced2653ac994d9a3e1664310cb8bdd134095726a6ca414c016264b1a802f7c08f6c4c0186384e9375a59fb3d447b4e3a72bc89beb8dd3950424bc66f243faa7bd726fc2b06c560a2e664b8741971dc82052e204a0e7383c7c0f41e7527d4f6e828643fbda540bea4bdcffb226c3e848d531deab84208e0dd562a83998e710e30dcd47993dcb47cbe08e428436ef79bf8f644ba7895a2b57623516b96a7e6607bc5086a152406572334b6fc878e9558dda01e81e3bc9e11d62f3b0187c6be21840e1afae33aa9ce1780619d6f8cb84424d22c47b6274b8b0432697975e7e62c1beedc9687077b2ea664c1062432dbc01"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:06:36+00:00",
+      "team_event_match": null,
+      "table_number": 1138,
+      "order": 3,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 185268,
+      "assigned_judge": null,
+      "players": [
+        118501,
+        185268
+      ]
+    },
+    {
+      "id": 5836150,
+      "player_match_relationships": [
+        {
+          "id": 11222909,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 201897,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Wyatt H",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045315,
+            "best_identifier": "TSS SouledOut",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 4,
+            "matches_lost": 2,
+            "matches_drawn": 0,
+            "total_match_points": 12,
+            "user": {
+              "id": 201897,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Wyatt H",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "671cf265-3ce8-4610-aa20-9bcb253c837a",
+              "name": "Sivir, Battle Mistress",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/a378da80-7bda-4bd3-9a77-93dfd3ab4e48.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=9db3ee7d14c0713aae0114b523d6a0ee76e9576cb71f5b6e553e1f7503c45f728e7b68a1cbaab31813033afec67a525fd05e13afa40fffaed851d8bd145112ea4e1952cb1bc65d9a924ac4fc0fb189616bc2936343fb520079a423c7c7718978ec12b177a6e6f2cb729a47cf9a7fe47c991d9cde712f9b7a633ab6f19c7ba83386670381f9fe798f6994650a625fe855e276a149bd2b58f6ec43b110ed0f411b899b3b8c5b6156e2b95a93fad9f75144dacd750f0deb2637627b7f87f29260abd297248e13d56c03ec9556a64021f29a352bc245b093d4f12ba2ebd5cd2c85fc5dd8e574fed4705e37c37d05650c618f31ca25ae3bef6592ab9bc0b538ce69d4"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222910,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 115026,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Christopher I",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4044376,
+            "best_identifier": "Sultai",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 6,
+            "matches_lost": 2,
+            "matches_drawn": 0,
+            "total_match_points": 18,
+            "user": {
+              "id": 115026,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Christopher I",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "cb40b057-a72c-47d4-9280-d1d5d5c4a20d",
+              "name": "Lillia, Bashful Bloom",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/e62bc147-819f-4ec9-9df4-a0bf7960ffca.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=9a3da00d88db7a505ade0f4b3d2407679c3ef20f68e072c2ebd1af9ad7d6014393fac0e0a71c7ab9ea52bfa747e020436e4158dbebc4792b3c660a283287e7600a5dcce21e917a9cc1a1203edc0fb10f75f2361ef68a9a548069da5a1d2ba8044931f282dbe418ab24e47ecb7e208bdf6a88810a035e98bb947824dce1ca44423469fd3bb870967399960934508d221a96da37ab3e8517120b0cd28e7388463eaf08fc1e977a1ce57868e845028a0614bc6b555619e5364fc851e70241d40080a1663a2a7795620df653d757c7a7deca3e4fa7ed03413d7fc79aa0a26b4d1444041aa7c9ae697bc993ab69844fcad6450c3dab59c4fabf894f72ce5afeb2fd51"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:08:27+00:00",
+      "team_event_match": null,
+      "table_number": 1139,
+      "order": 4,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 115026,
+      "assigned_judge": null,
+      "players": [
+        201897,
+        115026
+      ]
+    },
+    {
+      "id": 5836151,
+      "player_match_relationships": [
+        {
+          "id": 11222911,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 98940,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Angelo L",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4040964,
+            "best_identifier": "TSS housesarebig",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 9,
+            "user": {
+              "id": 98940,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Angelo L",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "dd07cdb7-d9d9-4a85-9b79-4b05524dbe37",
+              "name": "Master Yi, Wuju Bladesman",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/b975c54c-20cc-45e9-a4ef-2d9f7ec10d42.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=0d29a5f64e78a5aef9985daffc2b9aa27da9e2e3925b6b5cac2477c2fba423e4656f65277ad3feda0a97de04492a72255cac0a04a33661621aabd7cb5410620219c2a9cbde72ccf014afcad52146bde4fd043b0a189fc4ea49dd80dc07fb6e656feeedaba8e0ffe1f8739853e61c69401f978479b095c5fbf61140be0232477f73da8cb52af72afc81ddb92e5e0d1f25830839f163ab91e51f58248a86e76c413935ed1b38a064026f58c8cef0991e9f390b2d36e6fbbfb7b00c61a5153afd58fc6131e78bc9e123f053d2f9e1923978ce6e36a84467c20915fbda29be8c32684cec970b89267e8bc521518fa693b064fd971ff2360226fa0386f7c8d9fddf1f"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222912,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 178911,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Cesar G",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4039221,
+            "best_identifier": "cesarh1717",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 2,
+            "matches_drawn": 1,
+            "total_match_points": 10,
+            "user": {
+              "id": 178911,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Cesar G",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "739465fb-bef9-4f94-9aa1-3a288a59bcef",
+              "name": "LeBlanc, Deceiver",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/b972c8a5-df69-42a3-8608-3ca00bf25d68.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=71d3a23a431382a9abfd0a09022ee26e92fab5565b6de4ee1738dc5dd2c3a535953642a4304d79cdaba12d56f4c4efe7c613be2b3c8553d1402fd152ecc2b72e6328dd6e667ef51ed41766051059357fc68a744ec8973cd387a31efa7139500208172db5a70d8b2c020770526f1804a0da57241fa423e6f3c9bba7f9dc89e45b34355b0144fd604b032c9278ccc7d5e4c571c56fdcdc09abb8881256292d1d335cc5be1d00124fbeefacce776f141a19db53dafe7467cb5dd790e88afaff1bc1cb3629f8034bf3d80f069d30e0fd5618f2341b4e0e00bc03dec1cfd459c1eafe96b44b192fde5e2e5606dd13b654510385b937c6a8a0ef00a0fabbeb454c0a01"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:13:42+00:00",
+      "team_event_match": null,
+      "table_number": 1140,
+      "order": 5,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 178911,
+      "assigned_judge": null,
+      "players": [
+        98940,
+        178911
+      ]
+    },
+    {
+      "id": 5836152,
+      "player_match_relationships": [
+        {
+          "id": 11222913,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 184755,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Shawn D",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4038699,
+            "best_identifier": "Dhawally",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 5,
+            "matches_lost": 2,
+            "matches_drawn": 1,
+            "total_match_points": 16,
+            "user": {
+              "id": 184755,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Shawn D",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "7cc99ade-5a96-4724-a25e-42c9dadf4e61",
+              "name": "Diana, Scorn of the Moon",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/3fdea3a0-2265-480d-9c26-bb7ce08f6cb5.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=1a78e2cf0bd848d135f70c83c31123585a578ba9ae570ad6340d81604019c3e80ade24a51d31edfb83405f57c1d761baa8be20773fb4112945f4b07919283020fb299df5611fe820d2f902776eba9c8abfe4bfee7ff59bdb3dfddfdce8c70611b10808d501cc6eadc83f501a9585ce5af3c00fbd9343c091e7481baa9e2f99f2bb945c768e0227faf91c5577694afacde75417cfa9412c9f4e6133e261839d7004556c2af3737f393fecdf05e2e45b6e440c2272ddcc972bc80b170f5298dfad63ca7ffe239d10912a71edbb6a199837fd4e897260949ea99db7d17e751088007607b96eb3c4587ce14391b34f0e0e584998c335821b4095903c8966da78d17e"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222914,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 101534,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Benjamin G",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045293,
+            "best_identifier": "Evo",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 4,
+            "matches_lost": 2,
+            "matches_drawn": 0,
+            "total_match_points": 12,
+            "user": {
+              "id": 101534,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Benjamin G",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "dd07cdb7-d9d9-4a85-9b79-4b05524dbe37",
+              "name": "Master Yi, Wuju Bladesman",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/b975c54c-20cc-45e9-a4ef-2d9f7ec10d42.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=0d29a5f64e78a5aef9985daffc2b9aa27da9e2e3925b6b5cac2477c2fba423e4656f65277ad3feda0a97de04492a72255cac0a04a33661621aabd7cb5410620219c2a9cbde72ccf014afcad52146bde4fd043b0a189fc4ea49dd80dc07fb6e656feeedaba8e0ffe1f8739853e61c69401f978479b095c5fbf61140be0232477f73da8cb52af72afc81ddb92e5e0d1f25830839f163ab91e51f58248a86e76c413935ed1b38a064026f58c8cef0991e9f390b2d36e6fbbfb7b00c61a5153afd58fc6131e78bc9e123f053d2f9e1923978ce6e36a84467c20915fbda29be8c32684cec970b89267e8bc521518fa693b064fd971ff2360226fa0386f7c8d9fddf1f"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T17:58:18+00:00",
+      "team_event_match": null,
+      "table_number": 1141,
+      "order": 6,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 0,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 184755,
+      "assigned_judge": null,
+      "players": [
+        184755,
+        101534
+      ]
+    },
+    {
+      "id": 5836153,
+      "player_match_relationships": [
+        {
+          "id": 11222915,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 231040,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Michael W",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4044591,
+            "best_identifier": "Killjoy",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 9,
+            "user": {
+              "id": 231040,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Michael W",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "dd07cdb7-d9d9-4a85-9b79-4b05524dbe37",
+              "name": "Master Yi, Wuju Bladesman",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/b975c54c-20cc-45e9-a4ef-2d9f7ec10d42.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=0d29a5f64e78a5aef9985daffc2b9aa27da9e2e3925b6b5cac2477c2fba423e4656f65277ad3feda0a97de04492a72255cac0a04a33661621aabd7cb5410620219c2a9cbde72ccf014afcad52146bde4fd043b0a189fc4ea49dd80dc07fb6e656feeedaba8e0ffe1f8739853e61c69401f978479b095c5fbf61140be0232477f73da8cb52af72afc81ddb92e5e0d1f25830839f163ab91e51f58248a86e76c413935ed1b38a064026f58c8cef0991e9f390b2d36e6fbbfb7b00c61a5153afd58fc6131e78bc9e123f053d2f9e1923978ce6e36a84467c20915fbda29be8c32684cec970b89267e8bc521518fa693b064fd971ff2360226fa0386f7c8d9fddf1f"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222916,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 104759,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Alan K",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045361,
+            "best_identifier": "naLa",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 4,
+            "matches_lost": 2,
+            "matches_drawn": 1,
+            "total_match_points": 13,
+            "user": {
+              "id": 104759,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Alan K",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "dd07cdb7-d9d9-4a85-9b79-4b05524dbe37",
+              "name": "Master Yi, Wuju Bladesman",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/b975c54c-20cc-45e9-a4ef-2d9f7ec10d42.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=0d29a5f64e78a5aef9985daffc2b9aa27da9e2e3925b6b5cac2477c2fba423e4656f65277ad3feda0a97de04492a72255cac0a04a33661621aabd7cb5410620219c2a9cbde72ccf014afcad52146bde4fd043b0a189fc4ea49dd80dc07fb6e656feeedaba8e0ffe1f8739853e61c69401f978479b095c5fbf61140be0232477f73da8cb52af72afc81ddb92e5e0d1f25830839f163ab91e51f58248a86e76c413935ed1b38a064026f58c8cef0991e9f390b2d36e6fbbfb7b00c61a5153afd58fc6131e78bc9e123f053d2f9e1923978ce6e36a84467c20915fbda29be8c32684cec970b89267e8bc521518fa693b064fd971ff2360226fa0386f7c8d9fddf1f"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T17:48:43+00:00",
+      "team_event_match": null,
+      "table_number": 1142,
+      "order": 7,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 104759,
+      "assigned_judge": null,
+      "players": [
+        231040,
+        104759
+      ]
+    },
+    {
+      "id": 5836154,
+      "player_match_relationships": [
+        {
+          "id": 11222917,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 272238,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Nik M",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4038831,
+            "best_identifier": "NIKMIKIN",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 2,
+            "matches_drawn": 1,
+            "total_match_points": 10,
+            "user": {
+              "id": 272238,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Nik M",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "3bf6bd64-164e-4e47-9daa-871274568b6b",
+              "name": "Irelia, Blade Dancer",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/4f2c62f6-6859-4ee9-9e17-cbc52a19f692.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=63a7c599f18ab06ae91b880dbda67a73dcc97f0a77618b436e5739edbba9e05d9a3c59ad504cdc1fdc99fddbca4479284ef81aba6a3414fda34d134b96956d099b262c11cd1e4a6e81f41603cf105be38ba3b395c4a8f492a977db28c36b27011dc6745de5a5c79d9b714dc06ec8ee3096a81b498fa643296d94e56aad86281401f5d8b3356611196428b9a359bb74c63b79bafe462a2cd0365601bc96fec668e7f22a7ee055d061c393f8a2d17df80f6130e3adb7bfb51628a80a7c00297327aa33d141ffa18aafb728d10bfea034bccda65c9c80faadf477fc8c7bec14247ec9d9239f233b857bc405bbac35f83503b638c3ad1b5022041c6ff73d00bbe25d"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222918,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 112298,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "David M",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4044236,
+            "best_identifier": "davidsongbird",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 4,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 12,
+            "user": {
+              "id": 112298,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "David M",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "dd07cdb7-d9d9-4a85-9b79-4b05524dbe37",
+              "name": "Master Yi, Wuju Bladesman",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/b975c54c-20cc-45e9-a4ef-2d9f7ec10d42.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=0d29a5f64e78a5aef9985daffc2b9aa27da9e2e3925b6b5cac2477c2fba423e4656f65277ad3feda0a97de04492a72255cac0a04a33661621aabd7cb5410620219c2a9cbde72ccf014afcad52146bde4fd043b0a189fc4ea49dd80dc07fb6e656feeedaba8e0ffe1f8739853e61c69401f978479b095c5fbf61140be0232477f73da8cb52af72afc81ddb92e5e0d1f25830839f163ab91e51f58248a86e76c413935ed1b38a064026f58c8cef0991e9f390b2d36e6fbbfb7b00c61a5153afd58fc6131e78bc9e123f053d2f9e1923978ce6e36a84467c20915fbda29be8c32684cec970b89267e8bc521518fa693b064fd971ff2360226fa0386f7c8d9fddf1f"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:19:47+00:00",
+      "team_event_match": null,
+      "table_number": 1143,
+      "order": 8,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 112298,
+      "assigned_judge": null,
+      "players": [
+        272238,
+        112298
+      ]
+    },
+    {
+      "id": 5836155,
+      "player_match_relationships": [
+        {
+          "id": 11222919,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 113673,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Derek B",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4040428,
+            "best_identifier": "ASC Derek",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 2,
+            "matches_lost": 4,
+            "matches_drawn": 0,
+            "total_match_points": 6,
+            "user": {
+              "id": 113673,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Derek B",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "7cc99ade-5a96-4724-a25e-42c9dadf4e61",
+              "name": "Diana, Scorn of the Moon",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/3fdea3a0-2265-480d-9c26-bb7ce08f6cb5.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=1a78e2cf0bd848d135f70c83c31123585a578ba9ae570ad6340d81604019c3e80ade24a51d31edfb83405f57c1d761baa8be20773fb4112945f4b07919283020fb299df5611fe820d2f902776eba9c8abfe4bfee7ff59bdb3dfddfdce8c70611b10808d501cc6eadc83f501a9585ce5af3c00fbd9343c091e7481baa9e2f99f2bb945c768e0227faf91c5577694afacde75417cfa9412c9f4e6133e261839d7004556c2af3737f393fecdf05e2e45b6e440c2272ddcc972bc80b170f5298dfad63ca7ffe239d10912a71edbb6a199837fd4e897260949ea99db7d17e751088007607b96eb3c4587ce14391b34f0e0e584998c335821b4095903c8966da78d17e"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222920,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 146146,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Mike G",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4040509,
+            "best_identifier": "VinKelsier",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 1,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 3,
+            "user": {
+              "id": 146146,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Mike G",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "0c55a82d-cf06-4f11-bd72-c2a5f06f72d9",
+              "name": "Ahri, Nine-Tailed Fox",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/5637b98c-a3dd-4dfa-b5b2-8c57c0051f86.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=9085cc5ff9ef472cf300e9e39dc1d7cf6569acff13b1a787465bc81847b169cbac94d3b674514a88c6f659711aaef28a164c26c634f57f00feefbae2547b124f0262222b5a79c5bb805ae31de8626460bead5cf3b3cdb2cc5a16b1b50d175d5b0b0e4407fac221a48784fa45fcddb15d0b43f4e5a01fde21928109e2ff973fd6ece83ee739b85ff0d403c8afc20635c3474ad0ec04e912648781b148a70ab4c44fc017fbd787e9dd25ae0f175bf42c4f7af97487a4d2ff886cf067168805d0a1151a10f6ba19558a649a0e085d5ec4d4cf97a274801af45bc37d8c3c8423ed62ac067a503cfa30934816a743e06f4930e2ba22a5f6a0415f31bd5860c8bdd6da"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:08:00+00:00",
+      "team_event_match": null,
+      "table_number": 1144,
+      "order": 9,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 0,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 113673,
+      "assigned_judge": null,
+      "players": [
+        113673,
+        146146
+      ]
+    },
+    {
+      "id": 5836156,
+      "player_match_relationships": [
+        {
+          "id": 11222921,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 6492,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Christian C",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4041285,
+            "best_identifier": "Snapcastro",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 9,
+            "user": {
+              "id": 6492,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Christian C",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "dd07cdb7-d9d9-4a85-9b79-4b05524dbe37",
+              "name": "Master Yi, Wuju Bladesman",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/b975c54c-20cc-45e9-a4ef-2d9f7ec10d42.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=0d29a5f64e78a5aef9985daffc2b9aa27da9e2e3925b6b5cac2477c2fba423e4656f65277ad3feda0a97de04492a72255cac0a04a33661621aabd7cb5410620219c2a9cbde72ccf014afcad52146bde4fd043b0a189fc4ea49dd80dc07fb6e656feeedaba8e0ffe1f8739853e61c69401f978479b095c5fbf61140be0232477f73da8cb52af72afc81ddb92e5e0d1f25830839f163ab91e51f58248a86e76c413935ed1b38a064026f58c8cef0991e9f390b2d36e6fbbfb7b00c61a5153afd58fc6131e78bc9e123f053d2f9e1923978ce6e36a84467c20915fbda29be8c32684cec970b89267e8bc521518fa693b064fd971ff2360226fa0386f7c8d9fddf1f"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222922,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 160268,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "matthew g",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045494,
+            "best_identifier": "Aphorik221",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 0,
+            "matches_lost": 2,
+            "matches_drawn": 0,
+            "total_match_points": 0,
+            "user": {
+              "id": 160268,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "matthew g",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "bb9c4782-ce46-4b52-9d60-a520a71d4877",
+              "name": "Lux, Lady of Luminosity",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/74c9bc91-54fe-465e-b015-5460393ae671.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=66baab6630ba59c4a8e04a74fea569ea4bb458d7524d5268eb31cf7e3d8fc9342bb1aaa32e15c2fe2c937558340c529639958e3064887c2dfdde9954495e61ac06958d8a29a95945804a170a8aafa97c0758ed9e64ee598b956559694de0a11808b1eb56811f31245f1ade3bce7871778f86aeee022c33a5b0fa4f609047dbd1e647b1f77871763d5f0a078900c61628d753a96e96603ef1942bfd26c48f14de57977fd43684ebeeabb8aa075abe23abf911bfcb3468968e5523182c2572f1d5f96383bd4763f9199c0126e720400b6db0278bbc6326d588fcef4374387d99f794d8bdd321120e56d491e3a98d7f486ccf8e625e2cfbb8ef3cfdccab6aad15cb"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:12:39+00:00",
+      "team_event_match": null,
+      "table_number": 1145,
+      "order": 10,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 6492,
+      "assigned_judge": null,
+      "players": [
+        6492,
+        160268
+      ]
+    },
+    {
+      "id": 5836157,
+      "player_match_relationships": [
+        {
+          "id": 11222923,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 160945,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Robin N",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4041375,
+            "best_identifier": "M2 AsiaMandias",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 9,
+            "user": {
+              "id": 160945,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Robin N",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "7cc99ade-5a96-4724-a25e-42c9dadf4e61",
+              "name": "Diana, Scorn of the Moon",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/3fdea3a0-2265-480d-9c26-bb7ce08f6cb5.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=1a78e2cf0bd848d135f70c83c31123585a578ba9ae570ad6340d81604019c3e80ade24a51d31edfb83405f57c1d761baa8be20773fb4112945f4b07919283020fb299df5611fe820d2f902776eba9c8abfe4bfee7ff59bdb3dfddfdce8c70611b10808d501cc6eadc83f501a9585ce5af3c00fbd9343c091e7481baa9e2f99f2bb945c768e0227faf91c5577694afacde75417cfa9412c9f4e6133e261839d7004556c2af3737f393fecdf05e2e45b6e440c2272ddcc972bc80b170f5298dfad63ca7ffe239d10912a71edbb6a199837fd4e897260949ea99db7d17e751088007607b96eb3c4587ce14391b34f0e0e584998c335821b4095903c8966da78d17e"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222924,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 115706,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Shawn C",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 3997846,
+            "best_identifier": "CaptNintendo",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 2,
+            "matches_lost": 4,
+            "matches_drawn": 0,
+            "total_match_points": 6,
+            "user": {
+              "id": 115706,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Shawn C",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "671cf265-3ce8-4610-aa20-9bcb253c837a",
+              "name": "Sivir, Battle Mistress",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/a378da80-7bda-4bd3-9a77-93dfd3ab4e48.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=9db3ee7d14c0713aae0114b523d6a0ee76e9576cb71f5b6e553e1f7503c45f728e7b68a1cbaab31813033afec67a525fd05e13afa40fffaed851d8bd145112ea4e1952cb1bc65d9a924ac4fc0fb189616bc2936343fb520079a423c7c7718978ec12b177a6e6f2cb729a47cf9a7fe47c991d9cde712f9b7a633ab6f19c7ba83386670381f9fe798f6994650a625fe855e276a149bd2b58f6ec43b110ed0f411b899b3b8c5b6156e2b95a93fad9f75144dacd750f0deb2637627b7f87f29260abd297248e13d56c03ec9556a64021f29a352bc245b093d4f12ba2ebd5cd2c85fc5dd8e574fed4705e37c37d05650c618f31ca25ae3bef6592ab9bc0b538ce69d4"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:08:49+00:00",
+      "team_event_match": null,
+      "table_number": 1146,
+      "order": 11,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 0,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 160945,
+      "assigned_judge": null,
+      "players": [
+        160945,
+        115706
+      ]
+    },
+    {
+      "id": 5836158,
+      "player_match_relationships": [
+        {
+          "id": 11222925,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 165351,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Joseph L",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045327,
+            "best_identifier": "TreeB",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 2,
+            "matches_lost": 4,
+            "matches_drawn": 0,
+            "total_match_points": 6,
+            "user": {
+              "id": 165351,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Joseph L",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "671cf265-3ce8-4610-aa20-9bcb253c837a",
+              "name": "Sivir, Battle Mistress",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/a378da80-7bda-4bd3-9a77-93dfd3ab4e48.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=9db3ee7d14c0713aae0114b523d6a0ee76e9576cb71f5b6e553e1f7503c45f728e7b68a1cbaab31813033afec67a525fd05e13afa40fffaed851d8bd145112ea4e1952cb1bc65d9a924ac4fc0fb189616bc2936343fb520079a423c7c7718978ec12b177a6e6f2cb729a47cf9a7fe47c991d9cde712f9b7a633ab6f19c7ba83386670381f9fe798f6994650a625fe855e276a149bd2b58f6ec43b110ed0f411b899b3b8c5b6156e2b95a93fad9f75144dacd750f0deb2637627b7f87f29260abd297248e13d56c03ec9556a64021f29a352bc245b093d4f12ba2ebd5cd2c85fc5dd8e574fed4705e37c37d05650c618f31ca25ae3bef6592ab9bc0b538ce69d4"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222926,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 107635,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Harrison F",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4039609,
+            "best_identifier": "ASC Hfang",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 4,
+            "matches_lost": 2,
+            "matches_drawn": 1,
+            "total_match_points": 13,
+            "user": {
+              "id": 107635,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Harrison F",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "3bf6bd64-164e-4e47-9daa-871274568b6b",
+              "name": "Irelia, Blade Dancer",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/4f2c62f6-6859-4ee9-9e17-cbc52a19f692.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=63a7c599f18ab06ae91b880dbda67a73dcc97f0a77618b436e5739edbba9e05d9a3c59ad504cdc1fdc99fddbca4479284ef81aba6a3414fda34d134b96956d099b262c11cd1e4a6e81f41603cf105be38ba3b395c4a8f492a977db28c36b27011dc6745de5a5c79d9b714dc06ec8ee3096a81b498fa643296d94e56aad86281401f5d8b3356611196428b9a359bb74c63b79bafe462a2cd0365601bc96fec668e7f22a7ee055d061c393f8a2d17df80f6130e3adb7bfb51628a80a7c00297327aa33d141ffa18aafb728d10bfea034bccda65c9c80faadf477fc8c7bec14247ec9d9239f233b857bc405bbac35f83503b638c3ad1b5022041c6ff73d00bbe25d"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T17:45:00+00:00",
+      "team_event_match": null,
+      "table_number": 1147,
+      "order": 12,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 0,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 107635,
+      "assigned_judge": null,
+      "players": [
+        165351,
+        107635
+      ]
+    },
+    {
+      "id": 5836159,
+      "player_match_relationships": [
+        {
+          "id": 11222927,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 256859,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Sean R",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045473,
+            "best_identifier": "FYAMOJI",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 2,
+            "matches_lost": 4,
+            "matches_drawn": 0,
+            "total_match_points": 6,
+            "user": {
+              "id": 256859,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Sean R",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "6fc13a6f-1569-494e-a8fd-3a5106326427",
+              "name": "Ornn, Fire Below the Mountain",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/c9d7a165-fa6e-4f51-b954-474a0d674ae6.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=4fc960ea7e5e756898c680db44917d5e7ca66ca72b37003609ad83295a352e279ff3e5816c7e0affc14289ae142986cac62d8102c1db7e053b72cee5e5b45c3d25003b7fa46f2717d210210efa78b380de5c7316d21eae752e43701e3d2e19b956deee922af341e7878eb1abef892d86aeab135610205c60259f7540bf0604b4a0506fe9bd8cc277f000d2950e09d6665a44d2b1409faf88621eca272e39ba8badfd21f9db1fc3191dfaeaff9e720b190cd15aeef87112850b6e2bb252752dbd94f8a47f37e5e921b811e803787dbcf161809d9356fcb2118e477ba72aa27a652fde4f18d6f9a9927911c164a1ae704b57646cfd9ca6cf2ac96eaec634284c76"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222928,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 139757,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Richard L",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4041782,
+            "best_identifier": "Rowrin",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 2,
+            "matches_lost": 4,
+            "matches_drawn": 0,
+            "total_match_points": 6,
+            "user": {
+              "id": 139757,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Richard L",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "6682d92a-3a77-47ba-8b4d-fcdfb91de2ea",
+              "name": "Ivern, Green Father",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/8c45aa6f-0475-403b-9b4a-846779f3454b.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=73804cdd6f711ff1e19c0f930e3b04d22dd2062a39b359499528c80a90e69efc6dd4e572f2fe6210657f3ef72c64e905f8ee0cd7cef923537b09f950d61f03ee2491916c261232244404321bb851b6e97077b532cc0a88627a5b71330b46cf954d9ec07672c7ddc9583511c79907d172a94be95eb232761d53d10e0ba34f015f61cd06eb374d2828423a4bf850da57f53d2fe08d19020e969465ad6a4b6304a3cfb0d7b2f9937cc0008f1015c9a8033b8e3b90a54057fdf2495ccc7ed8aad7d800867e5f32292dae819caa940c33b35ac6893e8131b69cf5b623b6c7a6266d5f978380a8ec657373e70f2cec7a3437a069e7bf4c1a091d18df8afd2c7278485e"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:11:56+00:00",
+      "team_event_match": null,
+      "table_number": 1148,
+      "order": 13,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 256859,
+      "assigned_judge": null,
+      "players": [
+        256859,
+        139757
+      ]
+    },
+    {
+      "id": 5836160,
+      "player_match_relationships": [
+        {
+          "id": 11222929,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 396211,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Micah I",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045556,
+            "best_identifier": "Mihicular",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 1,
+            "matches_lost": 2,
+            "matches_drawn": 0,
+            "total_match_points": 3,
+            "user": {
+              "id": 396211,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Micah I",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "603b4961-ddff-4933-ab97-bc978cbbda38",
+              "name": "Viktor, Herald of the Arcane",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/a9b7f199-a31b-4f94-9b17-7cf640d5853a.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=10acb2be294a1b6fca583c32f68e0a0fe156d89eff712bbb21ac3ee85cc4def3ca6d9e553e1b4eec46e8deee394841b6f4fc45c35ed90579915a9a4c94fa94b91836cb5758836d4ff1435d5cd68718b60bf0dc4b31045d4fa782edc38eefdd821044cd5a94304a5e99b8df77e5787f61b175f7f4d9ff2d9f18ac7b584568c741519a1494f72014b2e608bb9e3622a509731afa71071b0951a052cee4c87822cbe61cad24c5321d218ce56623b8e29f94b1d739a1375fabf01b99ed4429d79899b827fd6d45493432381bbfb8118311a9daad69a521191cfd3f16af4c585ba7f51aead604995b9793a024a69f776ea0cdbf2635acf7a9f322acd8e253f3532667"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222930,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 135023,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "greg m",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4033319,
+            "best_identifier": "dood",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 0,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 0,
+            "user": {
+              "id": 135023,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "greg m",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "754a91dc-0b33-4d46-a997-7d0964bd3dce",
+              "name": "Jhin, Virtuoso",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/a54f40bc-6f61-4308-8cc6-47f78ccb8a4f.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=70145e692a2d584d0f92e954066e402d3a324a96e4c4d4ceb8540546df65c13b5cefa4a3547b8f0f379da28a1453dbf5bc2219cebb9ee41e1e4b6d7c35eaeeb93d61e13aa5cc3701503642ca2aa54fc9abde3a6b18135ef22a38ed5fe1dc6080e4c37e7d91e290fcc6f0ff928e60c1b2b8b83819d2b246dcce52fc2787c269ac57167d98e270f805c76df204636ecbdb314a6b23d096ebdea37a6851fd92bef28e82610d73110f97754880bc7641b7c0fe8a07ffb2ef770815f77ef4d1dde9ad206e3e0996bdc2ce25ec3beba62f418ccd1a9bfe6087a1dffa80ac4076c27ea9e0b83aaa2bdf750007035af30faa8bdf6945aa247e2c794b7f4b271ae3c3812f"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:06:55+00:00",
+      "team_event_match": null,
+      "table_number": 1149,
+      "order": 14,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 396211,
+      "assigned_judge": null,
+      "players": [
+        396211,
+        135023
+      ]
+    },
+    {
+      "id": 5836161,
+      "player_match_relationships": [
+        {
+          "id": 11222931,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 34836,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Ares G",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4038722,
+            "best_identifier": "hungryhippos",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 9,
+            "user": {
+              "id": 34836,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Ares G",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "dd07cdb7-d9d9-4a85-9b79-4b05524dbe37",
+              "name": "Master Yi, Wuju Bladesman",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/b975c54c-20cc-45e9-a4ef-2d9f7ec10d42.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=0d29a5f64e78a5aef9985daffc2b9aa27da9e2e3925b6b5cac2477c2fba423e4656f65277ad3feda0a97de04492a72255cac0a04a33661621aabd7cb5410620219c2a9cbde72ccf014afcad52146bde4fd043b0a189fc4ea49dd80dc07fb6e656feeedaba8e0ffe1f8739853e61c69401f978479b095c5fbf61140be0232477f73da8cb52af72afc81ddb92e5e0d1f25830839f163ab91e51f58248a86e76c413935ed1b38a064026f58c8cef0991e9f390b2d36e6fbbfb7b00c61a5153afd58fc6131e78bc9e123f053d2f9e1923978ce6e36a84467c20915fbda29be8c32684cec970b89267e8bc521518fa693b064fd971ff2360226fa0386f7c8d9fddf1f"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222932,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 187274,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Samuel B",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045004,
+            "best_identifier": "EndoSmasher",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 0,
+            "matches_lost": 4,
+            "matches_drawn": 0,
+            "total_match_points": 0,
+            "user": {
+              "id": 187274,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Samuel B",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "739465fb-bef9-4f94-9aa1-3a288a59bcef",
+              "name": "LeBlanc, Deceiver",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/b972c8a5-df69-42a3-8608-3ca00bf25d68.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=71d3a23a431382a9abfd0a09022ee26e92fab5565b6de4ee1738dc5dd2c3a535953642a4304d79cdaba12d56f4c4efe7c613be2b3c8553d1402fd152ecc2b72e6328dd6e667ef51ed41766051059357fc68a744ec8973cd387a31efa7139500208172db5a70d8b2c020770526f1804a0da57241fa423e6f3c9bba7f9dc89e45b34355b0144fd604b032c9278ccc7d5e4c571c56fdcdc09abb8881256292d1d335cc5be1d00124fbeefacce776f141a19db53dafe7467cb5dd790e88afaff1bc1cb3629f8034bf3d80f069d30e0fd5618f2341b4e0e00bc03dec1cfd459c1eafe96b44b192fde5e2e5606dd13b654510385b937c6a8a0ef00a0fabbeb454c0a01"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:09:04+00:00",
+      "team_event_match": null,
+      "table_number": 1150,
+      "order": 15,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 0,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 34836,
+      "assigned_judge": null,
+      "players": [
+        34836,
+        187274
+      ]
+    },
+    {
+      "id": 5836162,
+      "player_match_relationships": [
+        {
+          "id": 11222933,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 214319,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Oisin K",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 3959058,
+            "best_identifier": "TotalEclipse112",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 2,
+            "matches_lost": 4,
+            "matches_drawn": 0,
+            "total_match_points": 6,
+            "user": {
+              "id": 214319,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Oisin K",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "32a4f005-3590-4746-8af2-480eb1a6d56b",
+              "name": "Jinx, Loose Cannon",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/70ee0cd4-439a-4d00-8695-dd4c3d3aae65.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=b9a6dff70d0fd85dbfba81086891acbf0e38e047c6c27fdb0b0080b139c9a27219d647ef749c85cbcfae21aed60207f1d19a7da1216acaa9c2c9f840d19d80eb0df8c841117cc0cfc170039f41d571bff495369183cb138e579c02f3b121ba5b6009f1e4e827d74193e8e031b8007de425d7acb4f82831f6f2ae010af8d80a53952f8fb3e502958a26d4469a2bd46b80817165c9e6d336c6a4637e9962a95c28f063f04ffd0e7315eeb44516390391597d436fa5e3efad95506378a13d5f5d348bac969443c777c924e430c3984b52f53103b0868195d73cc537ba7ef76ca3531ee1f149c179f9f150132d9e18530b0e6ab69ce9d095ba6b22d50f62c198281e"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222934,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 132531,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Ryan W",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045472,
+            "best_identifier": "RoyGBiv00",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 1,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 3,
+            "user": {
+              "id": 132531,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Ryan W",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "3bf6bd64-164e-4e47-9daa-871274568b6b",
+              "name": "Irelia, Blade Dancer",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/4f2c62f6-6859-4ee9-9e17-cbc52a19f692.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=63a7c599f18ab06ae91b880dbda67a73dcc97f0a77618b436e5739edbba9e05d9a3c59ad504cdc1fdc99fddbca4479284ef81aba6a3414fda34d134b96956d099b262c11cd1e4a6e81f41603cf105be38ba3b395c4a8f492a977db28c36b27011dc6745de5a5c79d9b714dc06ec8ee3096a81b498fa643296d94e56aad86281401f5d8b3356611196428b9a359bb74c63b79bafe462a2cd0365601bc96fec668e7f22a7ee055d061c393f8a2d17df80f6130e3adb7bfb51628a80a7c00297327aa33d141ffa18aafb728d10bfea034bccda65c9c80faadf477fc8c7bec14247ec9d9239f233b857bc405bbac35f83503b638c3ad1b5022041c6ff73d00bbe25d"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:12:18+00:00",
+      "team_event_match": null,
+      "table_number": 1151,
+      "order": 16,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 214319,
+      "assigned_judge": null,
+      "players": [
+        214319,
+        132531
+      ]
+    },
+    {
+      "id": 5836163,
+      "player_match_relationships": [
+        {
+          "id": 11222935,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 284503,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Alexander F",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4045281,
+            "best_identifier": "Rocketboy37",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 3,
+            "matches_drawn": 0,
+            "total_match_points": 9,
+            "user": {
+              "id": 284503,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Alexander F",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "dd07cdb7-d9d9-4a85-9b79-4b05524dbe37",
+              "name": "Master Yi, Wuju Bladesman",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/b975c54c-20cc-45e9-a4ef-2d9f7ec10d42.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=0d29a5f64e78a5aef9985daffc2b9aa27da9e2e3925b6b5cac2477c2fba423e4656f65277ad3feda0a97de04492a72255cac0a04a33661621aabd7cb5410620219c2a9cbde72ccf014afcad52146bde4fd043b0a189fc4ea49dd80dc07fb6e656feeedaba8e0ffe1f8739853e61c69401f978479b095c5fbf61140be0232477f73da8cb52af72afc81ddb92e5e0d1f25830839f163ab91e51f58248a86e76c413935ed1b38a064026f58c8cef0991e9f390b2d36e6fbbfb7b00c61a5153afd58fc6131e78bc9e123f053d2f9e1923978ce6e36a84467c20915fbda29be8c32684cec970b89267e8bc521518fa693b064fd971ff2360226fa0386f7c8d9fddf1f"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222936,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 118677,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Berke K",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 3994349,
+            "best_identifier": "SucksBooty",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 2,
+            "matches_lost": 4,
+            "matches_drawn": 0,
+            "total_match_points": 6,
+            "user": {
+              "id": 118677,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Berke K",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "d28aa3e1-a745-4989-bcd9-3e96872a9b3e",
+              "name": "Kai'Sa, Daughter of the Void",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/77b2953a-5214-4421-862d-f33d8bc4590b.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=0fe753897d1e7073b17cfd456b012babba26a968dcb3b785790abeb0f18543ebeb7f3e339413b3b5ec8f30957df6d6751ebd2e173578069d02165a915a04a8434d17199bd17354e2ac662ca207e71d55d88e566404b9324ced33ec4b97bf0776d11e72de925b8124eb577f9cc89027296b2da9e73a1d001856e588b3fda3546a82e0663d2ceda2c14aea8439f5cb8616a7cb430348d03ed7910892273dc7d8656f0da1f9e6a120a729a8d612fe88fb856d49f38f8b46e09542b17d4ccf472979cb9d91865046a5deee078491947eba392cf8e363d8aab33af65554858c7fd5ec58a293a3ddeb2d37a874e448ac1664b33f0b9871fa6d590b4f504e0c4ad5c0d2"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T18:22:15+00:00",
+      "team_event_match": null,
+      "table_number": 1152,
+      "order": 17,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 1,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 284503,
+      "assigned_judge": null,
+      "players": [
+        284503,
+        118677
+      ]
+    },
+    {
+      "id": 5836164,
+      "player_match_relationships": [
+        {
+          "id": 11222937,
+          "player_order": 1,
+          "is_starting_player": false,
+          "player": {
+            "id": 290438,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Jason Y",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4039534,
+            "best_identifier": "jasoniltg",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 3,
+            "matches_lost": 2,
+            "matches_drawn": 1,
+            "total_match_points": 10,
+            "user": {
+              "id": 290438,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Jason Y",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "7cc99ade-5a96-4724-a25e-42c9dadf4e61",
+              "name": "Diana, Scorn of the Moon",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/3fdea3a0-2265-480d-9c26-bb7ce08f6cb5.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=1a78e2cf0bd848d135f70c83c31123585a578ba9ae570ad6340d81604019c3e80ade24a51d31edfb83405f57c1d761baa8be20773fb4112945f4b07919283020fb299df5611fe820d2f902776eba9c8abfe4bfee7ff59bdb3dfddfdce8c70611b10808d501cc6eadc83f501a9585ce5af3c00fbd9343c091e7481baa9e2f99f2bb945c768e0227faf91c5577694afacde75417cfa9412c9f4e6133e261839d7004556c2af3737f393fecdf05e2e45b6e440c2272ddcc972bc80b170f5298dfad63ca7ffe239d10912a71edbb6a199837fd4e897260949ea99db7d17e751088007607b96eb3c4587ce14391b34f0e0e584998c335821b4095903c8966da78d17e"
+            },
+            "special_user_identifier": null
+          }
+        },
+        {
+          "id": 11222938,
+          "player_order": 2,
+          "is_starting_player": false,
+          "player": {
+            "id": 105253,
+            "pronouns": null,
+            "country_code": null,
+            "best_identifier": "Jerry R",
+            "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+          },
+          "user_event_status": {
+            "id": 4042378,
+            "best_identifier": "callmecrazyj",
+            "is_guest": false,
+            "registration_status": "ELIMINATED",
+            "matches_won": 1,
+            "matches_lost": 4,
+            "matches_drawn": 0,
+            "total_match_points": 3,
+            "user": {
+              "id": 105253,
+              "pronouns": null,
+              "country_code": null,
+              "best_identifier": "Jerry R",
+              "game_user_profile_picture_url": "https://storage.googleapis.com/spicerack_media/game_images/3_riftbound/profile/7cc85539-e3b.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=c28f661db3b562c4bacb40ff4f775c460d043475dfbe063ac4c9c06c6e88caee3114bb8ea656c6d93dd32a5e8bc1a61ffe375784c3d190a43e90b5a2bf5a4cafdd8ae8d72cf3e20c311493b3024846878b37d8c48ba9c81e564644917d3692b4db26ceef95ba0d8ebcce5ff238d28fd50b3201507abaae74ad9e4c78efb476d66e77bb9ac595a2ef2fc3edba4a00dcfda526aae41a3c3984a36b2acadaa8cabb9d65c47528ea098f5a3ee20e225ebe5fa6b2374a6d0e62ecd6af2fbdda04adc80a6606222286d6003899b5cbc7c8add6cbccc63d3ffc70d5bb07d3e0c32650c553c2eef4374d7f842d3c8043799f6dcdcdeaef00acca0e00d244746d801e5262"
+            },
+            "deck_defining_card": {
+              "id": "3bf6bd64-164e-4e47-9daa-871274568b6b",
+              "name": "Irelia, Blade Dancer",
+              "image_url": "https://storage.googleapis.com/spicerack_media/cards/riftbound/4f2c62f6-6859-4ee9-9e17-cbc52a19f692.webp?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=storages-service-account%40counterbalance-381319.iam.gserviceaccount.com%2F20260629%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260629T121447Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=63a7c599f18ab06ae91b880dbda67a73dcc97f0a77618b436e5739edbba9e05d9a3c59ad504cdc1fdc99fddbca4479284ef81aba6a3414fda34d134b96956d099b262c11cd1e4a6e81f41603cf105be38ba3b395c4a8f492a977db28c36b27011dc6745de5a5c79d9b714dc06ec8ee3096a81b498fa643296d94e56aad86281401f5d8b3356611196428b9a359bb74c63b79bafe462a2cd0365601bc96fec668e7f22a7ee055d061c393f8a2d17df80f6130e3adb7bfb51628a80a7c00297327aa33d141ffa18aafb728d10bfea034bccda65c9c80faadf477fc8c7bec14247ec9d9239f233b857bc405bbac35f83503b638c3ad1b5022041c6ff73d00bbe25d"
+            },
+            "special_user_identifier": null
+          }
+        }
+      ],
+      "created_at": "2026-06-28T17:10:58+00:00",
+      "updated_at": "2026-06-28T17:56:28+00:00",
+      "team_event_match": null,
+      "table_number": 1153,
+      "order": 18,
+      "status": "COMPLETE",
+      "pod_number": null,
+      "match_is_intentional_draw": false,
+      "match_is_unintentional_draw": false,
+      "match_is_bye": false,
+      "match_is_loss": false,
+      "reports_are_in_conflict": false,
+      "games_drawn": 0,
+      "games_won_by_winner": 2,
+      "games_won_by_loser": 0,
+      "is_ghost_match": false,
+      "is_feature_match": false,
+      "deck_check_started": false,
+      "deck_check_completed": false,
+      "time_extension_seconds": 0,
+      "tournament_round": 1006351,
+      "reporting_player": null,
+      "winning_player": 290438,
+      "assigned_judge": null,
+      "players": [
+        290438,
+        105253
+      ]
+    }
+  ],
+  "next": null
+}

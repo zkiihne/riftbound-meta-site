@@ -1,10 +1,12 @@
 import { readFileSync } from "fs";
 import { join } from "path";
+import { Suspense } from "react";
 import type { EventMeta, TournamentData } from "@/lib/types";
 import MetaView from "@/app/components/MetaView";
 import TrendChart from "@/app/components/TrendChart";
 import MatchupSection from "@/app/components/MatchupSection";
 import CollapsibleSection from "@/app/components/CollapsibleSection";
+import LiveTournaments from "@/app/components/LiveTournaments";
 
 function loadTournaments(): TournamentData[] {
   const dataDir = join(process.cwd(), "data", "tournaments");
@@ -46,6 +48,20 @@ export default function Home() {
             </span>
           </p>
         </div>
+        <CollapsibleSection
+          title="Live tournaments"
+          description="Your team's current standings in tracked events. Cards highlight each member's rank, legend, and record live."
+          defaultOpen
+        >
+          <Suspense
+            fallback={
+              <p className="text-sm text-zinc-500">Loading live standings…</p>
+            }
+          >
+            <LiveTournaments />
+          </Suspense>
+        </CollapsibleSection>
+
         <CollapsibleSection
           title="Trends across events"
           description="How the most-played legends moved across regional qualifiers, chronologically."

@@ -200,7 +200,7 @@ function ChampionCard({
           {hasDecklists && (
             <span
               aria-hidden="true"
-              className="text-zinc-400 text-xs w-3 shrink-0"
+              className="text-zinc-500 text-xs w-3 shrink-0"
             >
               {expanded ? "▼" : "▶"}
             </span>
@@ -330,7 +330,7 @@ function DeckRow({ entry }: { entry: DeckEntry }) {
           disabled={!hasList}
           className={`flex items-center gap-3 flex-1 text-left min-w-0 ${!hasList ? "cursor-default" : ""}`}
         >
-          <span aria-hidden="true" className={`w-3 shrink-0 ${hasList ? "text-zinc-400" : "text-zinc-700"}`}>
+          <span aria-hidden="true" className={`w-3 shrink-0 ${hasList ? "text-zinc-500" : "text-zinc-700"}`}>
             {hasList ? (open ? "▼" : "▶") : "–"}
           </span>
           <span className="text-emerald-400 tabular-nums w-10 shrink-0">

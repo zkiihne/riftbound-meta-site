@@ -1,0 +1,77 @@
+{
+  "event_id": 526345,
+  "name": "SCG CON Las Vegas - Riftbound $5K Constructed",
+  "display_status": "complete",
+  "captured_at": "2026-06-29T08:14:50-0400",
+  "endpoints": {
+    "event": "https://api.cloudflare.riftbound.uvsgames.com/hydraproxy/api/v2/events/526345/",
+    "standings": "https://riftpulse.net/api/rq/standings?event_id=526345",
+    "events_list": "https://riftpulse.net/api/rq/events",
+    "round_matches": "https://api.cloudflare.riftbound.uvsgames.com/hydraproxy/api/v2/tournament-rounds/{round_id}/matches/paginated/"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "round_id": 1006350,
+      "phase": "swiss",
+      "matches": 19,
+      "file": "round-1-1006350.json"
+    },
+    {
+      "round": 2,
+      "round_id": 1006351,
+      "phase": "swiss",
+      "matches": 19,
+      "file": "round-2-1006351.json"
+    },
+    {
+      "round": 3,
+      "round_id": 1006352,
+      "phase": "swiss",
+      "matches": 19,
+      "file": "round-3-1006352.json"
+    },
+    {
+      "round": 4,
+      "round_id": 1006353,
+      "phase": "swiss",
+      "matches": 18,
+      "file": "round-4-1006353.json"
+    },
+    {
+      "round": 5,
+      "round_id": 1006354,
+      "phase": "swiss",
+      "matches": 16,
+      "file": "round-5-1006354.json"
+    },
+    {
+      "round": 6,
+      "round_id": 1006355,
+      "phase": "swiss",
+      "matches": 16,
+      "file": "round-6-1006355.json"
+    },
+    {
+      "round": 7,
+      "round_id": 1009886,
+      "phase": "topcut",
+      "matches": 4,
+      "file": "round-7-1009886.json"
+    },
+    {
+      "round": 8,
+      "round_id": 1009887,
+      "phase": "topcut",
+      "matches": 2,
+      "file": "round-8-1009887.json"
+    },
+    {
+      "round": 9,
+      "round_id": 1009888,
+      "phase": "topcut",
+      "matches": 1,
+      "file": "round-9-1009888.json"
+    }
+  ]
+}
