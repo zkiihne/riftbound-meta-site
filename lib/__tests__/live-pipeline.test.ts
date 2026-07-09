@@ -8,8 +8,17 @@ const SHEET_CSV = [
   "Player,Zachary Kiihne,ASC zkiihne,,,,self",
   "Player,Derek,ASC Derek,,,,",
   "Player,Ghost,ASC Ghost,,,,", // dropped in standings → excluded
-  "Tournament,Hartford RQ,,https://locator.riftbound.uvsgames.com/events/683264,2026-06-20,complete,",
+  // Blank sheet status → the fetch+assemble path runs; completion comes from
+  // the upstream display_status. A "complete" sheet status is the kill switch
+  // (serves a snapshot instead) and is covered separately below.
+  "Tournament,Hartford RQ,,https://locator.riftbound.uvsgames.com/events/683264,2026-06-20,,",
 ].join("\n");
+
+// Same sheet but with the kill switch tripped (row marked complete).
+const SHEET_CSV_COMPLETE = SHEET_CSV.replace(
+  ",2026-06-20,,",
+  ",2026-06-20,complete,"
+);
 
 const ZK = 11,
   DEREK = 22,
@@ -276,6 +285,23 @@ describe("getLiveTournaments — completed event", () => {
     const t = (await getLiveTournaments()).tournaments[0];
     expect(t.players.every((p) => p.liveStatus === "Final")).toBe(true);
     expect(t.players.every((p) => p.isPlaying === false)).toBe(true);
+  });
+});
+
+describe("getLiveTournaments — kill switch (sheet marked complete)", () => {
+  it("serves the static card without scraping when no snapshot is committed", async () => {
+    // No data/live-snapshots/683264.json exists in the test cwd, so the kill
+    // switch falls back to the empty card — and must NOT hit the live APIs.
+    const mock = installFetch({ sheetCsv: SHEET_CSV_COMPLETE });
+    const t = (await getLiveTournaments()).tournaments[0];
+    expect(t.name).toBe("Hartford RQ");
+    expect(t.status).toBe("complete");
+    expect(t.players).toEqual([]);
+    // Only the sheet CSV was fetched — no riftpulse standings, no UVS.
+    const hosts = mock.mock.calls.map(([u]) => String(u));
+    expect(hosts.some((u) => u.includes("docs.google.com"))).toBe(true);
+    expect(hosts.some((u) => u.includes("uvsgames"))).toBe(false);
+    expect(hosts.some((u) => u.includes("standings"))).toBe(false);
   });
 });
 

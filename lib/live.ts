@@ -36,6 +36,8 @@ import type {
   RawStandingPlayer,
   RoundDetail,
   SheetData,
+  SheetTournament,
+  TeamPlayer,
 } from "./live-core";
 
 // Re-export types/helpers so existing imports of "@/lib/live" keep working.
@@ -218,25 +220,19 @@ function humanizeStatus(s: string): string {
   return t.charAt(0).toUpperCase() + t.slice(1);
 }
 
-export async function getLiveTournaments(): Promise<{
-  tournaments: LiveTournament[];
-  teamSize: number;
-  sheetUrl: string;
-  error?: string;
-}> {
-  const sheetUrl = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/edit`;
-  let sheet: SheetData;
-  try {
-    sheet = await fetchSheet();
-  } catch (e) {
-    return {
-      tournaments: [],
-      teamSize: 0,
-      sheetUrl,
-      error: e instanceof Error ? e.message : String(e),
-    };
-  }
+// Shared per-request setup: sheet + team lookups + riftpulse event metadata.
+// Reused by getLiveTournaments (all rows) and snapshotEvent (one row).
+interface LiveContext {
+  sheet: SheetData;
+  team: TeamPlayer[];
+  selfTags: Set<string>;
+  byTag: Map<string, TeamPlayer>;
+  teamHandles: Set<string>;
+  eventMeta: Map<number, RawEvent>;
+}
 
+async function loadContext(): Promise<LiveContext> {
+  const sheet = await fetchSheet();
   const team = sheet.players;
   const selfTags = new Set(
     team.filter((p) => norm(p.notes) === "self").map((p) => norm(p.tag))
@@ -251,155 +247,223 @@ export async function getLiveTournaments(): Promise<{
   } catch {
     // non-fatal — fall back to sheet-provided name/date/status
   }
+  return { sheet, team, selfTags, byTag, teamHandles, eventMeta };
+}
+
+// The empty card: name/date/status from the sheet (+ riftpulse meta), no players.
+function makeBase(
+  t: SheetTournament,
+  eventId: number | null,
+  meta: RawEvent | undefined
+): LiveTournament {
+  return {
+    name: t.name || meta?.name || (eventId ? `Event ${eventId}` : t.url),
+    url: t.url,
+    date: t.date || meta?.start_datetime?.slice(0, 10) || "",
+    // Resolved after the round walk, which carries the UVS event status for
+    // non-RQ events that riftpulse doesn't know about.
+    status: (t.status || meta?.display_status || "").toString(),
+    eventId,
+    totalPlayers: 0,
+    currentRound: 0,
+    totalRounds: 0,
+    players: [],
+  };
+}
+
+// Frozen snapshot for a finished event: data/live-snapshots/<id>.json, written
+// by scripts/snapshot-live.ts the moment the sheet row is marked done. Served
+// verbatim so a completed card keeps its final standings with ZERO upstream
+// fetch. Missing/unreadable file → null (caller falls back to the empty card).
+function loadSnapshot(eventId: number | null): LiveTournament | null {
+  if (eventId == null) return null;
+  try {
+    const { readFileSync } = require("node:fs") as typeof import("node:fs");
+    const { join } = require("node:path") as typeof import("node:path");
+    const raw = readFileSync(
+      join(process.cwd(), "data", "live-snapshots", `${eventId}.json`),
+      "utf8"
+    );
+    return JSON.parse(raw) as LiveTournament;
+  } catch {
+    return null;
+  }
+}
+
+// Fetch + assemble one tournament card from the live APIs. Does NOT consult the
+// sheet kill switch — callers decide when to invoke it. Throws on hard failure
+// so the snapshot script never persists a broken card; getLiveTournaments wraps
+// the call in try/catch and degrades to an error card.
+async function fetchTournament(
+  t: SheetTournament,
+  base: LiveTournament,
+  eventId: number,
+  meta: RawEvent | undefined,
+  ctx: Pick<LiveContext, "byTag" | "selfTags" | "teamHandles">
+): Promise<LiveTournament> {
+  const { byTag, selfTags, teamHandles } = ctx;
+  // Standings (cheap) + round detail (heavy) in parallel. If the heavy
+  // walk fails, players still render from standings.
+  // Non-RQ events (e.g. SCG side events) have no riftpulse standings and
+  // 404. Degrade to empty standings like the round walk does below, so the
+  // card renders (round detail still works) instead of showing an error.
+  const standingsP = fetchJson<{ players: RawStandingPlayer[] }>(
+    `${RIFTPULSE}/standings?event_id=${eventId}`
+  ).catch(() => ({ players: [] as RawStandingPlayer[] }));
+  const detailP = fetchRoundDetail(eventId, teamHandles).catch(() => ({
+    detail: new Map<string, RoundDetail[]>(),
+    legends: new Map<string, string>(),
+    currentRound: 0,
+    totalRounds: 0,
+    displayStatus: "",
+    startingPlayerCount: 0,
+    matchCounts: new Map<number, number>(),
+  }));
+  const [
+    standings,
+    {
+      detail,
+      legends,
+      currentRound,
+      totalRounds,
+      displayStatus,
+      startingPlayerCount,
+      matchCounts,
+    },
+  ] = await Promise.all([standingsP, detailP]);
+
+  // Sheet status wins; then riftpulse meta; then the UVS event status
+  // (the only source for non-RQ events), humanized for display.
+  const statusText = (
+    t.status ||
+    meta?.display_status ||
+    humanizeStatus(displayStatus)
+  ).toString();
+  const eventComplete = statusText.toLowerCase().includes("complete");
+
+  const active = standings.players.filter(
+    (p) => p.registration_status !== "DROPPED_BEFORE_ROUND_1"
+  );
+  const players: PlayerStanding[] = [];
+  const added = new Set<string>();
+  for (const p of active) {
+    const member = byTag.get(norm(p.username));
+    if (!member) continue;
+    const handle = norm(p.username);
+    const rounds = detail.get(handle) ?? [];
+    const cur = rounds.find((r) => r.round === currentRound);
+    const { liveStatus, isPlaying } = deriveLiveStatus({
+      eventComplete,
+      currentRound,
+      cur,
+    });
+
+    players.push({
+      name: member.name,
+      tag: p.username,
+      rank: p.final_place_in_standings ?? 0,
+      wins: p.matches_won ?? 0,
+      losses: p.matches_lost ?? 0,
+      draws: p.matches_drawn ?? 0,
+      legend: p.legend_name ?? "—",
+      isSelf: selfTags.has(handle),
+      rounds,
+      liveStatus,
+      isPlaying,
+    });
+    added.add(handle);
+  }
+
+  // Non-RQ events have no riftpulse standings, so team members only appear
+  // in the UVS round detail. Synthesize them from rounds (record + own
+  // legend derived from the matches; unranked since there's no standings).
+  for (const [handle, rounds] of detail) {
+    if (added.has(handle)) continue;
+    const member = byTag.get(handle);
+    if (!member) continue;
+    const cur = rounds.find((r) => r.round === currentRound);
+    const { liveStatus, isPlaying } = deriveLiveStatus({
+      eventComplete,
+      currentRound,
+      cur,
+    });
+    const { wins, losses, draws } = recordFromRounds(rounds);
+    players.push({
+      name: member.name,
+      tag: member.tag,
+      rank: 0,
+      wins,
+      losses,
+      draws,
+      legend: legends.get(handle) ?? "—",
+      isSelf: selfTags.has(handle),
+      rounds,
+      liveStatus,
+      isPlaying,
+    });
+    added.add(handle);
+  }
+  // Bracket annotations: label each Top Cut round by its stage, and give
+  // the player a finish (Champion / Finalist / Top N) from how far they went.
+  for (const pl of players) {
+    for (const r of pl.rounds) {
+      if (r.phase === "Top Cut")
+        r.stage = topCutStage(matchCounts.get(r.round) ?? 0);
+    }
+    const finish = topCutFinish(pl.rounds, matchCounts);
+    if (finish) pl.finish = finish;
+  }
+
+  players.sort(compareStandings);
+  return {
+    ...base,
+    status: statusText,
+    // Real field size: standings count for RQ events, UVS starting count
+    // for non-RQ events. Never the team-member count (was misleading).
+    totalPlayers: active.length || startingPlayerCount,
+    currentRound,
+    totalRounds,
+    players,
+  };
+}
+
+export async function getLiveTournaments(): Promise<{
+  tournaments: LiveTournament[];
+  teamSize: number;
+  sheetUrl: string;
+  error?: string;
+}> {
+  const sheetUrl = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/edit`;
+  let context: LiveContext;
+  try {
+    context = await loadContext();
+  } catch (e) {
+    return {
+      tournaments: [],
+      teamSize: 0,
+      sheetUrl,
+      error: e instanceof Error ? e.message : String(e),
+    };
+  }
+
+  const { sheet, team, selfTags, byTag, teamHandles, eventMeta } = context;
+  const ctx = { byTag, selfTags, teamHandles };
 
   const tournaments = await Promise.all(
     sheet.tournaments.map(async (t): Promise<LiveTournament> => {
       const eventId = parseEventId(t.url);
       const meta = eventId != null ? eventMeta.get(eventId) : undefined;
-      const base: LiveTournament = {
-        name: t.name || meta?.name || (eventId ? `Event ${eventId}` : t.url),
-        url: t.url,
-        date: t.date || meta?.start_datetime?.slice(0, 10) || "",
-        // Resolved after the round walk, which carries the UVS event status for
-        // non-RQ events that riftpulse doesn't know about.
-        status: (t.status || meta?.display_status || "").toString(),
-        eventId,
-        totalPlayers: 0,
-        currentRound: 0,
-        totalRounds: 0,
-        players: [],
-      };
-      // Sheet status is the kill switch: once a row is marked finished, skip the
-      // standings + round-detail fetch entirely. The minute-ly Vercel cron still
-      // fires but each hit is a cheap no-op (read CSV, return the static card).
+      const base = makeBase(t, eventId, meta);
+      // Sheet status is the kill switch: once a row is marked finished, stop
+      // scraping and serve the committed snapshot (frozen final standings). No
+      // snapshot yet → the empty static card. The minute-ly Vercel cron still
+      // fires but each hit is a cheap no-op (read CSV + local JSON).
       if (/done|final|complete|finished/.test(norm(t.status)))
-        return base;
+        return loadSnapshot(eventId) ?? base;
       if (eventId == null) return { ...base, error: "no event id in URL" };
 
       try {
-        // Standings (cheap) + round detail (heavy) in parallel. If the heavy
-        // walk fails, players still render from standings.
-        // Non-RQ events (e.g. SCG side events) have no riftpulse standings and
-        // 404. Degrade to empty standings like the round walk does below, so the
-        // card renders (round detail still works) instead of showing an error.
-        const standingsP = fetchJson<{ players: RawStandingPlayer[] }>(
-          `${RIFTPULSE}/standings?event_id=${eventId}`
-        ).catch(() => ({ players: [] as RawStandingPlayer[] }));
-        const detailP = fetchRoundDetail(eventId, teamHandles).catch(() => ({
-          detail: new Map<string, RoundDetail[]>(),
-          legends: new Map<string, string>(),
-          currentRound: 0,
-          totalRounds: 0,
-          displayStatus: "",
-          startingPlayerCount: 0,
-          matchCounts: new Map<number, number>(),
-        }));
-        const [
-          standings,
-          {
-            detail,
-            legends,
-            currentRound,
-            totalRounds,
-            displayStatus,
-            startingPlayerCount,
-            matchCounts,
-          },
-        ] = await Promise.all([standingsP, detailP]);
-
-        // Sheet status wins; then riftpulse meta; then the UVS event status
-        // (the only source for non-RQ events), humanized for display.
-        const statusText = (
-          t.status ||
-          meta?.display_status ||
-          humanizeStatus(displayStatus)
-        ).toString();
-        const eventComplete = statusText.toLowerCase().includes("complete");
-
-        const active = standings.players.filter(
-          (p) => p.registration_status !== "DROPPED_BEFORE_ROUND_1"
-        );
-        const players: PlayerStanding[] = [];
-        const added = new Set<string>();
-        for (const p of active) {
-          const member = byTag.get(norm(p.username));
-          if (!member) continue;
-          const handle = norm(p.username);
-          const rounds = detail.get(handle) ?? [];
-          const cur = rounds.find((r) => r.round === currentRound);
-          const { liveStatus, isPlaying } = deriveLiveStatus({
-            eventComplete,
-            currentRound,
-            cur,
-          });
-
-          players.push({
-            name: member.name,
-            tag: p.username,
-            rank: p.final_place_in_standings ?? 0,
-            wins: p.matches_won ?? 0,
-            losses: p.matches_lost ?? 0,
-            draws: p.matches_drawn ?? 0,
-            legend: p.legend_name ?? "—",
-            isSelf: selfTags.has(handle),
-            rounds,
-            liveStatus,
-            isPlaying,
-          });
-          added.add(handle);
-        }
-
-        // Non-RQ events have no riftpulse standings, so team members only appear
-        // in the UVS round detail. Synthesize them from rounds (record + own
-        // legend derived from the matches; unranked since there's no standings).
-        for (const [handle, rounds] of detail) {
-          if (added.has(handle)) continue;
-          const member = byTag.get(handle);
-          if (!member) continue;
-          const cur = rounds.find((r) => r.round === currentRound);
-          const { liveStatus, isPlaying } = deriveLiveStatus({
-            eventComplete,
-            currentRound,
-            cur,
-          });
-          const { wins, losses, draws } = recordFromRounds(rounds);
-          players.push({
-            name: member.name,
-            tag: member.tag,
-            rank: 0,
-            wins,
-            losses,
-            draws,
-            legend: legends.get(handle) ?? "—",
-            isSelf: selfTags.has(handle),
-            rounds,
-            liveStatus,
-            isPlaying,
-          });
-          added.add(handle);
-        }
-        // Bracket annotations: label each Top Cut round by its stage, and give
-        // the player a finish (Champion / Finalist / Top N) from how far they went.
-        for (const pl of players) {
-          for (const r of pl.rounds) {
-            if (r.phase === "Top Cut")
-              r.stage = topCutStage(matchCounts.get(r.round) ?? 0);
-          }
-          const finish = topCutFinish(pl.rounds, matchCounts);
-          if (finish) pl.finish = finish;
-        }
-
-        players.sort(compareStandings);
-        return {
-          ...base,
-          status: statusText,
-          // Real field size: standings count for RQ events, UVS starting count
-          // for non-RQ events. Never the team-member count (was misleading).
-          totalPlayers: active.length || startingPlayerCount,
-          currentRound,
-          totalRounds,
-          players,
-        };
+        return await fetchTournament(t, base, eventId, meta, ctx);
       } catch (e) {
         return { ...base, error: e instanceof Error ? e.message : String(e) };
       }
@@ -407,4 +471,17 @@ export async function getLiveTournaments(): Promise<{
   );
 
   return { tournaments, teamSize: team.length, sheetUrl };
+}
+
+// Force-fetch one event's card from the live APIs, ignoring the sheet kill
+// switch. Used by scripts/snapshot-live.ts to freeze a finished event before
+// its row is marked done. Throws if the event isn't in the sheet or the fetch
+// fails, so a bad run never overwrites a good snapshot.
+export async function snapshotEvent(eventId: number): Promise<LiveTournament> {
+  const { sheet, selfTags, byTag, teamHandles, eventMeta } = await loadContext();
+  const t = sheet.tournaments.find((x) => parseEventId(x.url) === eventId);
+  if (!t) throw new Error(`event ${eventId} is not a Tournament row in the sheet`);
+  const meta = eventMeta.get(eventId);
+  const base = makeBase(t, eventId, meta);
+  return fetchTournament(t, base, eventId, meta, { byTag, selfTags, teamHandles });
 }

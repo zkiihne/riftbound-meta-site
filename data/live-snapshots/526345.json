@@ -1,0 +1,395 @@
+{
+  "name": "Test event",
+  "url": "https://locator.riftbound.uvsgames.com/events/526345",
+  "date": "2026-06-28",
+  "status": "complete",
+  "eventId": 526345,
+  "totalPlayers": 38,
+  "currentRound": 9,
+  "totalRounds": 9,
+  "players": [
+    {
+      "name": "nalkpas",
+      "tag": "ASC nalkpas",
+      "rank": 0,
+      "wins": 4,
+      "losses": 0,
+      "draws": 2,
+      "legend": "Diana, Scorn of the Moon",
+      "isSelf": false,
+      "rounds": [
+        {
+          "round": 1,
+          "phase": "Swiss",
+          "table": 1184,
+          "result": "W",
+          "games": "2-0",
+          "inProgress": false,
+          "opponent": "callmecrazyj",
+          "opponentLegend": "Irelia, Blade Dancer",
+          "opponentRecord": "1-4"
+        },
+        {
+          "round": 2,
+          "phase": "Swiss",
+          "table": 1136,
+          "result": "D",
+          "games": "1 drawn",
+          "inProgress": false,
+          "opponent": "RoxasBennison",
+          "opponentLegend": "Irelia, Blade Dancer",
+          "opponentRecord": "3-2"
+        },
+        {
+          "round": 3,
+          "phase": "Swiss",
+          "table": 1139,
+          "result": "W",
+          "games": "2-1",
+          "inProgress": false,
+          "opponent": "DinoDexter",
+          "opponentLegend": "Viktor, Herald of the Arcane",
+          "opponentRecord": "3-3"
+        },
+        {
+          "round": 4,
+          "phase": "Swiss",
+          "table": 1138,
+          "result": "W",
+          "games": "2-0",
+          "inProgress": false,
+          "opponent": "PrevailingForce",
+          "opponentLegend": "Kha'Zix, Voidreaver",
+          "opponentRecord": "3-2"
+        },
+        {
+          "round": 5,
+          "phase": "Swiss",
+          "table": 1137,
+          "result": "W",
+          "games": "2-1",
+          "inProgress": false,
+          "opponent": "davidsongbird",
+          "opponentLegend": "Master Yi, Wuju Bladesman",
+          "opponentRecord": "4-3"
+        },
+        {
+          "round": 6,
+          "phase": "Swiss",
+          "table": 1135,
+          "result": "D",
+          "games": "3 drawn",
+          "inProgress": false,
+          "opponent": "fafafgvcwrqrebcg",
+          "opponentLegend": "Ezreal, Prodigal Explorer",
+          "opponentRecord": "8-0"
+        },
+        {
+          "round": 7,
+          "phase": "Top Cut",
+          "table": 1137,
+          "result": "W",
+          "games": "2-1",
+          "inProgress": false,
+          "opponent": "ASC Hfang",
+          "opponentLegend": "Irelia, Blade Dancer",
+          "opponentRecord": "4-2",
+          "stage": "Top 8"
+        },
+        {
+          "round": 8,
+          "phase": "Top Cut",
+          "table": 1136,
+          "result": "W",
+          "games": "2-1",
+          "inProgress": false,
+          "opponent": "Sultai",
+          "opponentLegend": "Lillia, Bashful Bloom",
+          "opponentRecord": "6-2",
+          "stage": "Top 4"
+        },
+        {
+          "round": 9,
+          "phase": "Top Cut",
+          "table": 1135,
+          "result": "L",
+          "games": "0-2",
+          "inProgress": false,
+          "opponent": "fafafgvcwrqrebcg",
+          "opponentLegend": "Ezreal, Prodigal Explorer",
+          "opponentRecord": "8-0",
+          "stage": "Final"
+        }
+      ],
+      "liveStatus": "Final",
+      "isPlaying": false,
+      "finish": "Finalist"
+    },
+    {
+      "name": "Ryan",
+      "tag": "ASC Ryan",
+      "rank": 0,
+      "wins": 4,
+      "losses": 1,
+      "draws": 1,
+      "legend": "Diana, Scorn of the Moon",
+      "isSelf": false,
+      "rounds": [
+        {
+          "round": 1,
+          "phase": "Swiss",
+          "table": 1180,
+          "result": "W",
+          "games": "2-1",
+          "inProgress": false,
+          "opponent": "Snapcastro",
+          "opponentLegend": "Master Yi, Wuju Bladesman",
+          "opponentRecord": "3-3"
+        },
+        {
+          "round": 2,
+          "phase": "Swiss",
+          "table": 1137,
+          "result": "L",
+          "games": "1-2",
+          "inProgress": false,
+          "opponent": "DinoDexter",
+          "opponentLegend": "Viktor, Herald of the Arcane",
+          "opponentRecord": "3-3"
+        },
+        {
+          "round": 3,
+          "phase": "Swiss",
+          "table": 1148,
+          "result": "W",
+          "games": "2-0",
+          "inProgress": false,
+          "opponent": "TSS housesarebig",
+          "opponentLegend": "Master Yi, Wuju Bladesman",
+          "opponentRecord": "3-3"
+        },
+        {
+          "round": 4,
+          "phase": "Swiss",
+          "table": 1143,
+          "result": "W",
+          "games": "2-0",
+          "inProgress": false,
+          "opponent": "ASC Derek",
+          "opponentLegend": "Diana, Scorn of the Moon",
+          "opponentRecord": "2-4"
+        },
+        {
+          "round": 5,
+          "phase": "Swiss",
+          "table": 1136,
+          "result": "W",
+          "games": "2-1",
+          "inProgress": false,
+          "opponent": "RoxasBennison",
+          "opponentLegend": "Irelia, Blade Dancer",
+          "opponentRecord": "3-2"
+        },
+        {
+          "round": 6,
+          "phase": "Swiss",
+          "table": 1136,
+          "result": "D",
+          "games": "3 drawn",
+          "inProgress": false,
+          "opponent": "Dhawally",
+          "opponentLegend": "Diana, Scorn of the Moon",
+          "opponentRecord": "5-2"
+        },
+        {
+          "round": 7,
+          "phase": "Top Cut",
+          "table": 1136,
+          "result": "L",
+          "games": "1-2",
+          "inProgress": false,
+          "opponent": "Sultai",
+          "opponentLegend": "Lillia, Bashful Bloom",
+          "opponentRecord": "6-2",
+          "stage": "Top 8"
+        }
+      ],
+      "liveStatus": "Final",
+      "isPlaying": false,
+      "finish": "Top 8"
+    },
+    {
+      "name": "Hfang",
+      "tag": "ASC Hfang",
+      "rank": 0,
+      "wins": 4,
+      "losses": 1,
+      "draws": 1,
+      "legend": "Irelia, Blade Dancer",
+      "isSelf": false,
+      "rounds": [
+        {
+          "round": 1,
+          "phase": "Swiss",
+          "table": 1183,
+          "result": "L",
+          "games": "0-2",
+          "inProgress": false,
+          "opponent": "Dhawally",
+          "opponentLegend": "Diana, Scorn of the Moon",
+          "opponentRecord": "5-2"
+        },
+        {
+          "round": 2,
+          "phase": "Swiss",
+          "table": 1147,
+          "result": "W",
+          "games": "2-0",
+          "inProgress": false,
+          "opponent": "TreeB",
+          "opponentLegend": "Sivir, Battle Mistress",
+          "opponentRecord": "2-4"
+        },
+        {
+          "round": 3,
+          "phase": "Swiss",
+          "table": 1143,
+          "result": "W",
+          "games": "2-0",
+          "inProgress": false,
+          "opponent": "Mihicular",
+          "opponentLegend": "Viktor, Herald of the Arcane",
+          "opponentRecord": "1-2"
+        },
+        {
+          "round": 4,
+          "phase": "Swiss",
+          "table": 1139,
+          "result": "W",
+          "games": "2-1",
+          "inProgress": false,
+          "opponent": "NIKMIKIN",
+          "opponentLegend": "Irelia, Blade Dancer",
+          "opponentRecord": "3-2"
+        },
+        {
+          "round": 5,
+          "phase": "Swiss",
+          "table": 1138,
+          "result": "W",
+          "games": "2-1",
+          "inProgress": false,
+          "opponent": "DinoDexter",
+          "opponentLegend": "Viktor, Herald of the Arcane",
+          "opponentRecord": "3-3"
+        },
+        {
+          "round": 6,
+          "phase": "Swiss",
+          "table": 1137,
+          "result": "D",
+          "games": "1 drawn",
+          "inProgress": false,
+          "opponent": "naLa",
+          "opponentLegend": "Master Yi, Wuju Bladesman",
+          "opponentRecord": "4-2"
+        },
+        {
+          "round": 7,
+          "phase": "Top Cut",
+          "table": 1137,
+          "result": "L",
+          "games": "1-2",
+          "inProgress": false,
+          "opponent": "ASC nalkpas",
+          "opponentLegend": "Diana, Scorn of the Moon",
+          "opponentRecord": "6-1",
+          "stage": "Top 8"
+        }
+      ],
+      "liveStatus": "Final",
+      "isPlaying": false,
+      "finish": "Top 8"
+    },
+    {
+      "name": "Derek",
+      "tag": "ASC Derek",
+      "rank": 0,
+      "wins": 2,
+      "losses": 4,
+      "draws": 0,
+      "legend": "Diana, Scorn of the Moon",
+      "isSelf": false,
+      "rounds": [
+        {
+          "round": 1,
+          "phase": "Swiss",
+          "table": 1181,
+          "result": "W",
+          "games": "2-1",
+          "inProgress": false,
+          "opponent": "EndoSmasher",
+          "opponentLegend": "LeBlanc, Deceiver",
+          "opponentRecord": "0-4"
+        },
+        {
+          "round": 2,
+          "phase": "Swiss",
+          "table": 1144,
+          "result": "W",
+          "games": "2-0",
+          "inProgress": false,
+          "opponent": "VinKelsier",
+          "opponentLegend": "Ahri, Nine-Tailed Fox",
+          "opponentRecord": "1-3"
+        },
+        {
+          "round": 3,
+          "phase": "Swiss",
+          "table": 1135,
+          "result": "L",
+          "games": "0-2",
+          "inProgress": false,
+          "opponent": "Dhawally",
+          "opponentLegend": "Diana, Scorn of the Moon",
+          "opponentRecord": "5-2"
+        },
+        {
+          "round": 4,
+          "phase": "Swiss",
+          "table": 1143,
+          "result": "L",
+          "games": "0-2",
+          "inProgress": false,
+          "opponent": "ASC Ryan",
+          "opponentLegend": "Diana, Scorn of the Moon",
+          "opponentRecord": "4-2"
+        },
+        {
+          "round": 5,
+          "phase": "Swiss",
+          "table": 1141,
+          "result": "L",
+          "games": "0-2",
+          "inProgress": false,
+          "opponent": "Evo",
+          "opponentLegend": "Master Yi, Wuju Bladesman",
+          "opponentRecord": "4-2"
+        },
+        {
+          "round": 6,
+          "phase": "Swiss",
+          "table": 1144,
+          "result": "L",
+          "games": "0-2",
+          "inProgress": false,
+          "opponent": "TSS housesarebig",
+          "opponentLegend": "Master Yi, Wuju Bladesman",
+          "opponentRecord": "3-3"
+        }
+      ],
+      "liveStatus": "Final",
+      "isPlaying": false
+    }
+  ]
+}
