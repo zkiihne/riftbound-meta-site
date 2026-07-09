@@ -4,6 +4,8 @@
 // TESTER_PROJECT = "Riftbound".
 // NEVER import this from a client component: it reads NOTION_TOKEN.
 
+import { isFlagged } from "@/lib/feedback-safety";
+
 const NOTION_VERSION = "2025-09-03";
 // Anima Tasks DB data source. Overridable via env, defaults to the same id the CLI uses.
 const DATA_SOURCE_ID =
@@ -30,14 +32,20 @@ function makeTitle(feedback: string): string {
   return `${TITLE_PREFIX}${summary}`;
 }
 
-function buildBody(feedback: string, ctx: FeedbackContext) {
+function buildBody(feedback: string, ctx: FeedbackContext, flagged: boolean) {
   const meta: string[] = [];
   if (ctx.path) meta.push(`Page: ${ctx.path}`);
   if (ctx.viewport) meta.push(`Viewport: ${ctx.viewport}`);
   meta.push(`Tester project: ${TESTER_PROJECT}`);
   meta.push("Source: in-app feedback widget");
 
-  const lines = [meta.join(" · "), feedback.trim()];
+  const lines = [meta.join(" · ")];
+  if (flagged) {
+    lines.push(
+      "⚠ Auto-flagged: contains instruction-override phrasing — held in Inbox for manual review, not auto-queued.",
+    );
+  }
+  lines.push(feedback.trim());
   return lines
     .filter((t) => t.trim())
     .map((t) => ({
@@ -46,19 +54,24 @@ function buildBody(feedback: string, ctx: FeedbackContext) {
     }));
 }
 
+// Injection defense (proportionate — the agent-queue runner is the real
+// backstop, treating all submitted text as untrusted data): clean feedback
+// auto-routes to "Agent queue"; feedback with obvious instruction-override
+// phrasing is held in "Inbox" for a manual glance. Every trust-bearing field
+// below is hard-coded server-side; the client supplies only feedback text +
+// context and can never set title prefix, project, status, or assignee.
 function buildPage(feedback: string, ctx: FeedbackContext) {
-  // Every trust-bearing field is hard-coded here on the server. The client
-  // supplies ONLY feedback text + context; it can never set title prefix,
-  // project, status, or assignee.
+  const flagged = isFlagged(feedback);
+  const status = flagged ? "Inbox" : "Agent queue";
   return {
     parent: { type: "data_source_id", data_source_id: DATA_SOURCE_ID },
     properties: {
       Name: { title: [{ text: { content: makeTitle(feedback) } }] },
-      "Task Status": { select: { name: "Inbox" } }, // lands in Inbox and STAYS — no auto-promotion
+      "Task Status": { select: { name: status } },
       Assignee: { people: [{ id: ZACHARY_USER_ID }] },
       "Tester Project": { select: { name: TESTER_PROJECT } },
     },
-    children: buildBody(feedback, ctx),
+    children: buildBody(feedback, ctx, flagged),
   };
 }
 

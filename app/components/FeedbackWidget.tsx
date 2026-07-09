@@ -1,28 +1,19 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
-// Floating tester-feedback widget. Visible ONLY when the URL carries ?feedback=1
-// (the param alone gates visibility/submission — normal visitors never see it).
-// Trust lives entirely server-side in /api/tester-feedback; this just collects text.
+// Floating feedback widget. Always visible to every visitor — no ?feedback=1
+// gate. Trust lives entirely server-side in /api/tester-feedback; this just
+// collects text. Clean submissions auto-route to the Notion Agent queue.
 // Themed for the Riftbound dark/emerald palette (no shared design tokens here).
 
 type Status = "idle" | "sending" | "done" | "error";
 
 export default function FeedbackWidget() {
-  const [enabled, setEnabled] = useState(false);
   const [open, setOpen] = useState(false);
   const [text, setText] = useState("");
   const [honeypot, setHoneypot] = useState("");
   const [status, setStatus] = useState<Status>("idle");
-
-  useEffect(() => {
-    // Read the param client-side (avoids a Suspense bailout from useSearchParams).
-    const params = new URLSearchParams(window.location.search);
-    setEnabled(params.get("feedback") === "1");
-  }, []);
-
-  if (!enabled) return null;
 
   async function submit() {
     if (!text.trim() || status === "sending") return;

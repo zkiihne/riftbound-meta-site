@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { createTesterTask, type FeedbackContext } from "@/lib/notion";
 import { allowRequest } from "@/lib/ratelimit";
+import { sanitizeFeedback } from "@/lib/feedback-safety";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -29,7 +30,11 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: true });
   }
 
-  const feedback = typeof b.feedback === "string" ? b.feedback.trim() : "";
+  // Strip control chars / normalize newlines before any length or content check,
+  // so the value validated here is exactly what gets stored and later read by
+  // the agent-queue runner.
+  const feedback =
+    typeof b.feedback === "string" ? sanitizeFeedback(b.feedback) : "";
   if (!feedback) {
     return NextResponse.json({ error: "feedback is required" }, { status: 400 });
   }
